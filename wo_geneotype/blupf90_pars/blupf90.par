@@ -36,4 +36,4 @@ OPTION saveGInve2se
 OPTION conv_crit 1d-12
 OPTION maxrounds 1000
 OPTION use_yams
-OPTION blksize 1 ##blksize 4 là cho mô hình 4 tính trạng
+OPTION blksize 1 ##blksize 4 is for a 4-trait model
