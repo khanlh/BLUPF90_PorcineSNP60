@@ -86,13 +86,19 @@ $$
 
 ## Running `airemlf90` and `blupf90`
 
-/mnt/f/BLUPF90/renumf90 renum.par
+Set `BLUPF90_DIR` to the folder with the BLUPF90 programs:
 
+```bash
+export BLUPF90_DIR=/path/to/BLUPF90
 
-/mnt/f/BLUPF90/blupf90 aireml.par
+"$BLUPF90_DIR/renumf90" renum.par
+"$BLUPF90_DIR/blupf90" aireml.par
+"$BLUPF90_DIR/blupf90" blupf90.par
+```
 
+For long runs, use `nohup` and follow progress in the log file:
 
-/mnt/f/BLUPF90/blupf90 blupf90.par
-
-Note: commandline nohup /mnt/f/BLUPF90/blupf90+ blupf90.par > blupf90.out & is better and you can tracking the .log file
+```bash
+nohup "$BLUPF90_DIR/blupf90+" blupf90.par > blupf90.out &
+```
 
